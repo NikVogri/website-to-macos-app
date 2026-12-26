@@ -69,3 +69,7 @@ in the app. You can change this in the app's menu.
 ```bash
 swift test
 ```
+
+## License
+
+[MIT](LICENSE)
